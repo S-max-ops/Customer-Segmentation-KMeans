@@ -128,3 +128,6 @@ These segments provide useful insights into customer behaviour and help business
 Machine Learning & Data Science Project
 
 **Project:** Customer Segmentation using K-Means Clustering
+
+🌐 Live Demo:
+https://lnkd.in/dxW9tRvp
